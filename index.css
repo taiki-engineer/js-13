@@ -1,0 +1,40 @@
+body{
+    font-family: sans-serif;
+    background: #f4f4f4;
+    padding: 20px;
+}
+
+textarea{
+    width: 500px;
+    height: 80px;
+    font-size: 16px;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.buttons{
+    margin: 10px 0;
+}
+
+button{
+    padding: 6px 12px;
+    margin-right: 5px;
+}
+
+#main{
+    margin-top: 20px;
+}
+
+.memo{
+    max-width: 500px;
+    background: #e6f4d7;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+}
+
+.memo.new {
+    border: 2px solid green;
+}
+
+
